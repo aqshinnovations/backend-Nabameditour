@@ -32,8 +32,8 @@ class Doctor(models.Model):
     about_en = models.TextField(blank=True, null=True)
     about_ar = models.TextField(blank=True, null=True)
 
-    experience_en = models.CharField(max_length=255, blank=True, null=True)
-    experience_ar = models.CharField(max_length=255, blank=True, null=True)
+    experience_en = models.TextField(max_length=255, blank=True, null=True)
+    experience_ar = models.TextField(max_length=255, blank=True, null=True)
 
     position_en = models.CharField(max_length=255, blank=True, null=True)
     position_ar = models.CharField(max_length=255, blank=True, null=True)
